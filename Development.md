@@ -47,7 +47,7 @@ The API also migrates automatically on start when `Database:AutoMigrate` is true
 
 ## Documentation animations
 
-The GIFs in `wiki/images` are assembled from browser screenshots of the running app (one frame per step, about 1.5 s each).
+The GIFs in `images` are assembled from browser screenshots of the running app (one frame per step, about 1.5 s each).
 
 ## Known limitations
 

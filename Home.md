@@ -33,5 +33,4 @@ CSFrontEnd/   Angular application
 ApiDesign/    OpenAPI description (ClinicService.yaml)
 UML/          Database diagram (Clinic.ncp)
 DataBase/     Local SQLite database
-wiki/         This documentation
 ```

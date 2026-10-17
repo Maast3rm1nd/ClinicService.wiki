@@ -33,5 +33,4 @@ CSFrontEnd/   приложение Angular
 ApiDesign/    описание OpenAPI (ClinicService.yaml)
 UML/          диаграмма БД (Clinic.ncp)
 DataBase/     локальная база SQLite
-wiki/         эта документация
 ```
